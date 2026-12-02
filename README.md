@@ -160,7 +160,7 @@ trajectory-workbench/
 | macOS / Linux | — | 支持 Apple Silicon (M1/M2/M3/M4) |
 | Docker Desktop | 4.0+ | 需分配至少 8GB 内存 |
 | Python | 3.10+ | 推荐使用 `uv` 包管理器 |
-| Node.js | 18+ | 用于前端 Web UI |
+| Node.js | `^20.19.0 \|\| >=22.12.0` | 先用 node --version 检查；不支持 Node 21 |
 | DeepSeek API Key | — | 在 [platform.deepseek.com](https://platform.deepseek.com) 获取 |
 | KVM 支持 | — | Mobile Agent 场景需要（Linux 需 `/dev/kvm`，macOS 需 Rosetta 2） |
 
@@ -194,7 +194,7 @@ brew install uv node
 ```bash
 docker --version      # 应输出版本号
 python3 --version     # 需要 3.10+
-node --version        # 需要 18+
+node --version        # 需要 ^20.19.0 || >=22.12.0
 uv --version          # 应输出版本号
 ```
 
